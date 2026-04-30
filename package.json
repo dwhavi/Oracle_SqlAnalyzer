@@ -1,0 +1,42 @@
+{
+  "name": "oracle-sql-analyzer",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run build:main && npm run build:anon",
+    "build:main": "cross-env VITE_PAGE=main vite build",
+    "build:anon": "cross-env VITE_PAGE=anonymizer vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@codemirror/lang-sql": "^6.9.1",
+    "@codemirror/state": "^6.5.2",
+    "@codemirror/theme-one-dark": "^6.1.2",
+    "@codemirror/view": "^6.36.3",
+    "@fontsource/inter": "^5.2.5",
+    "codemirror": "^6.0.2",
+    "d3-drag": "^3.0.0",
+    "d3-force": "^3.0.0",
+    "d3-selection": "^3.0.0",
+    "d3-zoom": "^3.0.0",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^2.5.2",
+    "lucide-react": "^0.511.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.3.0",
+    "@types/react": "^18.3.23",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react-swc": "^3.9.0",
+    "cross-env": "^10.1.0",
+    "vite": "^6.3.5",
+    "vite-plugin-singlefile": "^2.3.3",
+    "vitest": "^3.1.3"
+  }
+}
